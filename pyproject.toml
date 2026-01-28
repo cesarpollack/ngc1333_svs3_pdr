@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ngc1333-svs3-pdr"
+version = "0.1.0"
+description = "Reproducible, script-based analysis of the JWST/NIRSpec 1–5 µm spectrum of NGC 1333–SVS3 (IPAC .tbl)."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.23",
+  "astropy>=5.3",
+  "matplotlib>=3.7",
+  "specutils>=1.12",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

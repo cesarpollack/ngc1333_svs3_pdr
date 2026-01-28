@@ -1,0 +1,10 @@
+name: ngc1333-svs3-pdr
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - astropy
+  - matplotlib
+  - specutils
+  - pip
